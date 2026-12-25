@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="simata/nous.png" alt="Νους" width="140">
+  <img width="140" height="140" alt="Νους" src="https://github.com/user-attachments/assets/3ae3fd9c-b198-4328-9cb1-baf25a745cf1" />
   &nbsp;&nbsp;
-  <img src="simata/nous2.png" alt="Νους 2" width="140">
+  <img width="140" height="140" alt="Νους 2" src="https://github.com/user-attachments/assets/25dd2a42-f70b-4f1f-9967-ed353e8825ae" />
 </p>
 
 <h1 align="center">Νους</h1>
