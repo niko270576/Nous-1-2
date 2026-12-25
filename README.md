@@ -1,7 +1,8 @@
-[README (4).md](https://github.com/user-attachments/files/36844993/README.4.md)[Uploading README (<p align="center">
-  <img src="nous.png" alt="Νους" width="140">
+<p align="center">
+<img width="140" height="140" alt="8896bb5c-773b-4d0f-b822-148453d6ea75" src="https://github.com/user-attachments/assets/3ae3fd9c-b198-4328-9cb1-baf25a745cf1" />
   &nbsp;&nbsp;
-  <img src="nous2.png" alt="Νους 2" width="140">
+ <img width="140" height="140" alt="a152bcef-7a80-4bff-80c7-f1ad7bdb6295" src="https://github.com/user-attachments/assets/25dd2a42-f70b-4f1f-9967-ed353e8825ae" />
+
 </p>
 
 <h1 align="center">Νους</h1>
