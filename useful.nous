@@ -1,0 +1,36 @@
+"""Tools the AI uses by itself: calculations, the date, web pages. And the commands repeat and dice."""
+import ast as _ast
+import operator as _op
+from datetime import datetime as _datetime
+
+_ops = {_ast.Add: _op.add, _ast.Sub: _op.sub, _ast.Mult: _op.mul, _ast.Div: _op.truediv, _ast.Mod: _op.mod, _ast.USub: _op.neg}
+
+def _calc(n):
+    if isinstance(n, _ast.Constant) and isinstance(n.value, (int, float)): return n.value
+    if isinstance(n, _ast.BinOp) and isinstance(n.op, _ast.Pow):
+        a, b = _calc(n.left), _calc(n.right)
+        if abs(b) > 100: raise ValueError("power too large")
+        return a ** b
+    if isinstance(n, _ast.BinOp): return _ops[type(n.op)](_calc(n.left), _calc(n.right))
+    if isinstance(n, _ast.UnaryOp): return _ops[type(n.op)](_calc(n.operand))
+    raise ValueError("only numbers and operations")
+
+tool def calculate(expression: str):
+    "Does arithmetic exactly, e.g. (12.5 + 3) * 4"
+    return _calc(_ast.parse(expression, mode="eval").body)
+
+tool def now():
+    "Tells today's date and time"
+    return _datetime.now().strftime("%Y-%m-%d %H:%M")
+
+tool def read_page(link: str):
+    "Reads the text of a web page"
+    import re
+    page = re.sub(r"(?is)<(script|style).*?</\1>", " ", fetch(link))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page))[:8000]
+
+command repeat(times):
+    for _i in range(times): yield _i
+
+command dice(sides):
+    print "You rolled", random.randint(1, sides)

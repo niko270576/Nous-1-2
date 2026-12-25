@@ -1,8 +1,7 @@
 <p align="center">
-<img width="140" height="140" alt="8896bb5c-773b-4d0f-b822-148453d6ea75" src="https://github.com/user-attachments/assets/3ae3fd9c-b198-4328-9cb1-baf25a745cf1" />
+  <img src="simata/nous.png" alt="Νους" width="140">
   &nbsp;&nbsp;
- <img width="140" height="140" alt="a152bcef-7a80-4bff-80c7-f1ad7bdb6295" src="https://github.com/user-attachments/assets/25dd2a42-f70b-4f1f-9967-ed353e8825ae" />
-
+  <img src="simata/nous2.png" alt="Νους 2" width="140">
 </p>
 
 <h1 align="center">Νους</h1>
@@ -109,4 +108,3 @@ The English guide is in [`english/NOUS.md`](english/NOUS.md), with [examples](en
 ### License
 
 [Apache 2.0](LICENSE)
-4).md…]()
