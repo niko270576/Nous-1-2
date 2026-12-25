@@ -1,6 +1,7 @@
-[README (3).md](https://github.com/user-attachments/files/36844924/README.3.md)
-<p align="center">
-  <img src="simata/nous.png" alt="Νους" width="140">
+[README (4).md](https://github.com/user-attachments/files/36844993/README.4.md)[Uploading README (<p align="center">
+  <img src="nous.png" alt="Νους" width="140">
+  &nbsp;&nbsp;
+  <img src="nous2.png" alt="Νους 2" width="140">
 </p>
 
 <h1 align="center">Νους</h1>
@@ -107,3 +108,4 @@ The English guide is in [`english/NOUS.md`](english/NOUS.md), with [examples](en
 ### License
 
 [Apache 2.0](LICENSE)
+4).md…]()
